@@ -1,0 +1,9 @@
+Personalities for eddi
+
+Put the personality files into the %APPDATA/EDDI/personalities folder. Restart
+EDDI and you should be able to select the personality in the speech resonder
+tab.
+
+If you also copy the default 'eddi.json' to personalities, you will see two
+"EDDI" personalities in the selector, and won't know which is which. If this
+bothers you then do not copy the default personalitiy to the folder.
